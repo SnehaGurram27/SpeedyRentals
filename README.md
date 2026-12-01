@@ -1,4 +1,4 @@
-# Speedy Rentals – Car Rental Management System
+# Speedy Rentals – Car Rental System
 
 Speedy Rentals is a full-stack Car Rental Management System developed using Python, Django, Django REST Framework, MySQL, HTML, CSS, and JavaScript.
 
