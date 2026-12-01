@@ -1,29 +1,44 @@
-
 # Speedy Rentals – Car Rental Management System
 
-Speedy Rentals is a backend-based Car Rental Management System developed using Python, Django, Django REST Framework, and MySQL.
+Speedy Rentals is a full-stack Car Rental Management System developed using Python, Django, Django REST Framework, MySQL, HTML, CSS, and JavaScript.
 
-The application provides REST APIs for customer authentication, car management, customer profiles, and vehicle bookings. It uses JWT authentication to secure customer operations and role-based permissions to restrict administrative operations.
+The application allows customers to browse cars, register, log in, make bookings, and manage their booking history. It also provides an administrator dashboard for managing cars and customer bookings.
+
+The backend uses JWT authentication and role-based permissions to protect customer and administrative operations.
 
 ## Technologies Used
 
+### Backend
 - Python
 - Django
 - Django REST Framework
 - MySQL
 - Django REST Framework Simple JWT
 - drf-spectacular (Swagger API Documentation)
-- Postman (API Testing)
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+
+### Tools
+- PyCharm
+- MySQL Workbench
+- Postman
+- Swagger UI
+- Git and GitHub
 
 ## Key Features
 
-### 1. Authentication
-- JWT-based user authentication.
+### 1. User Authentication
+- Customer registration and login.
+- JWT-based authentication.
 - Access and refresh token functionality.
-- Protected API endpoints.
+- Automatic access-token refresh.
+- Protected customer and administrator pages.
 
 ### 2. Car Management
-- Retrieve car listings and individual car details.
+- View available cars and individual car details.
 - Search cars by name and brand.
 - Filter cars by fuel type, transmission, price, and availability.
 - Admin-only car creation, updating, and deletion.
@@ -31,6 +46,7 @@ The application provides REST APIs for customer authentication, car management, 
 ### 3. Booking Management
 - Create and view customer bookings.
 - View individual booking details.
+- View booking history.
 - Cancel eligible bookings.
 - Calculate rental costs based on rental duration.
 - Validate pickup and return dates.
@@ -38,12 +54,20 @@ The application provides REST APIs for customer authentication, car management, 
 - Prevent duplicate booking requests.
 - Admin booking management and status updates.
 
-### 4. Customer Profile
+### 4. Customer Profile Management
 - Retrieve customer profile details.
 - Update phone number and address.
 - Validate profile information.
 
-### 5. API Documentation
+### 5. Admin Dashboard
+- View total cars and booking statistics.
+- View pending bookings.
+- Manage cars (Add, View, Edit, Delete).
+- View customer bookings.
+- Update booking statuses.
+- Restrict administrative access using role-based permissions.
+
+### 6. API Documentation
 - Interactive Swagger documentation.
 - ReDoc API documentation.
 - Organized API endpoints and request schemas.
@@ -61,7 +85,7 @@ After starting the Django development server, access:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SnehaGurram27/SpeedyRentals
 cd SpeedyRentals
 ```
 
@@ -93,9 +117,9 @@ Create a MySQL database named:
 CREATE DATABASE speedy_rentals;
 ```
 
-Update the database configuration in `config/settings.py` with your local MySQL credentials.
+Configure your local database credentials and Django secret key in the project's `.env` file, using the environment variable names expected by `config/settings.py`.
 
-Do not upload passwords or secret keys to GitHub.
+Do not upload `.env` files, database passwords, or secret keys to GitHub.
 
 ### 6. Apply Database Migrations
 
@@ -109,26 +133,59 @@ python manage.py migrate
 python manage.py createsuperuser
 ```
 
-### 8. Run the Development Server
+### 8. Run the Django Development Server
 
 ```bash
 python manage.py runserver
 ```
 
-The application will run at:
+The backend API will run at:
 
 http://127.0.0.1:8000/
 
+### 9. Run the Frontend
+
+Open the `frontend/index.html` file using PyCharm's built-in web server or another local web server.
+
+Ensure the Django backend is running before using the frontend.
+
 ## Testing
 
-The APIs were manually tested using Postman and Swagger UI, covering authentication, permissions, CRUD operations, booking validation, and customer profile management.
+The application was tested using Postman, Swagger UI, and the browser.
 
-## Project Status
+Testing covered:
 
-Backend development and API documentation completed.
+- Customer registration and login.
+- JWT authentication and token refresh.
+- Car listing, searching, and filtering.
+- Booking creation and cancellation.
+- Booking date validation and availability checks.
+- Customer profile operations.
+- Admin car CRUD operations.
+- Admin booking management and status updates.
+- Role-based access control.
+- Restricting customer access to administrative APIs and pages.
 
-Frontend development using HTML, CSS, and JavaScript is planned as the next phase.
+## Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Login Page
+![Login Page](screenshots/login.png)
+
+### 3. Registration Page
+![Registration Page](screenshots/registration.png)
+
+### 4. Booking Page
+![Booking Page](screenshots/booking-page.png)
+
+### 5. My Bookings
+![My Bookings](screenshots/my-bookings.png)
+
+### 6. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ## Author
 
-Sneha Gurram
+### Sneha Gurram

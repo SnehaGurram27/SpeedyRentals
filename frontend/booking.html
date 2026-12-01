@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Car | Speedy Rentals</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">
+                Speedy<span>Rentals</span>
+            </h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#cars">Our Cars</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+
+        <h1>Book Your Car</h1>
+
+        <p>Complete the details below to reserve your car.</p>
+
+        <!-- Selected Car Details -->
+        <div id="selectedCar" class="selected-car">
+            Loading car details...
+        </div>
+
+        <!-- Booking Form -->
+        <form id="bookingForm">
+
+            <!-- Pickup Date -->
+            <div class="form-group">
+                <label for="pickupDate">Pickup Date</label>
+
+                <input
+                    type="date"
+                    id="pickupDate"
+                    required
+                >
+            </div>
+
+            <!-- Return Date -->
+            <div class="form-group">
+                <label for="returnDate">Return Date</label>
+
+                <input
+                    type="date"
+                    id="returnDate"
+                    required
+                >
+            </div>
+
+            <!-- Total Rental Amount -->
+            <div class="form-group">
+                <label for="totalAmount">Total Rental Amount</label>
+
+                <h2 id="totalAmount">₹0.00</h2>
+            </div>
+
+            <!-- Confirm Booking Button -->
+            <button type="submit" class="book-btn">
+                Confirm Booking
+            </button>
+
+            <!-- Booking Message -->
+            <p id="bookingMessage"></p>
+
+        </form>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script src="api.js"></script>
+    <script src="booking.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>
+

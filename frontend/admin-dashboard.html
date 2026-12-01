@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Speedy Rentals</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <h2 class="logo">
+            Speedy<span>Rentals</span>
+        </h2>
+
+        <ul class="nav-links">
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+            <li><a href="admin-cars.html">Manage Cars</a></li>
+            <li><a href="admin-bookings.html">Manage Bookings</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<section class="admin-dashboard">
+
+    <div class="admin-container">
+
+        <h1>Admin Dashboard</h1>
+
+        <p class="admin-subtitle">
+            Welcome to Speedy Rentals Administration.
+        </p>
+
+        <div class="admin-cards">
+
+            <div class="admin-card">
+                <h3>Total Cars</h3>
+                <p id="totalCars">Loading...</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Total Bookings</h3>
+                <p id="totalBookings">Loading...</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Pending Bookings</h3>
+                <p id="pendingBookings">Loading...</p>
+            </div>
+
+        </div>
+
+        <div id="adminMessage"></div>
+
+    </div>
+
+</section>
+
+<script src="api.js"></script>
+<script src="admin-dashboard.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

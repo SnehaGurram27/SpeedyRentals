@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Cars | Speedy Rentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Speedy<span>Rentals</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+            <li><a href="admin-cars.html">Manage Cars</a></li>
+            <li><a href="admin-bookings.html">Manage Bookings</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="admin-cars-section">
+    <div class="admin-cars-container">
+
+        <h1>Manage Cars</h1>
+        <p class="admin-subtitle">
+            Add, view, update and delete rental cars.
+        </p>
+
+        <div id="carMessage"></div>
+
+        <!-- Add / Edit Car Form -->
+        <div class="admin-form-container">
+
+            <h2 id="formTitle">Add New Car</h2>
+
+            <form id="carForm">
+
+                <input type="hidden" id="carId">
+
+                <div class="admin-form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Car Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="brand">Brand</label>
+                        <input type="text" id="brand" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="model">Model</label>
+                        <input type="text" id="model" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registrationNumber">Registration Number</label>
+                        <input type="text" id="registrationNumber" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pricePerDay">Price Per Day (₹)</label>
+                        <input type="number" id="pricePerDay"
+                               min="1" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fuelType">Fuel Type</label>
+                        <select id="fuelType" required>
+                            <option value="">Select Fuel Type</option>
+                            <option value="Petrol">Petrol</option>
+                            <option value="Diesel">Diesel</option>
+                            <option value="Electric">Electric</option>
+                            <option value="CNG">CNG</option>
+                            <option value="Hybrid">Hybrid</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transmission">Transmission</label>
+                        <select id="transmission" required>
+                            <option value="">Select Transmission</option>
+                            <option value="Manual">Manual</option>
+                            <option value="Automatic">Automatic</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="seats">Number of Seats</label>
+                        <input type="number" id="seats"
+                               min="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="isAvailable">Availability</label>
+                        <select id="isAvailable" required>
+                            <option value="true">Available</option>
+                            <option value="false">Not Available</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="admin-form-buttons">
+                    <button type="submit" id="saveCarButton">
+                        Add Car
+                    </button>
+
+                    <button type="button" id="cancelEditButton"
+                            style="display:none;">
+                        Cancel Edit
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <!-- Car List -->
+        <div class="admin-car-list">
+
+            <h2>All Cars</h2>
+
+            <div class="admin-table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Car</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Price / Day</th>
+                            <th>Fuel</th>
+                            <th>Transmission</th>
+                            <th>Seats</th>
+                            <th>Availability</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="carTableBody">
+                        <tr>
+                            <td colspan="10">Loading cars...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<script src="api.js"></script>
+<script src="admin-cars.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Speedy Rentals | Car Rental Service</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Speedy<span>Rentals</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cars">Our Cars</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="my-bookings.html">My Bookings</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a href="login.html"
+                   class="login-btn"
+                   id="loginLink">
+                    Login
+                </a>
+
+                <a href="#"
+                   id="logoutLink"
+                   class="login-btn">
+                    Logout
+                </a>
+
+                <a href="register.html"
+                   class="register-btn"
+                   id="registerLink">
+                    Register
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Find Your Perfect Ride</h1>
+
+            <p>
+                Explore our cars and enjoy a comfortable journey
+                with Speedy Rentals.
+            </p>
+
+            <a href="#cars" class="primary-btn">
+                Explore Cars
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Car Search Section -->
+    <section class="search-section" id="cars">
+
+        <h2>Find Your Car</h2>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search car name or brand"
+            >
+
+            <button id="searchButton">
+                Search
+            </button>
+
+        </div>
+
+        <div id="carList" class="car-list">
+            <!-- Cars will be displayed here using JavaScript -->
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <h2>About Speedy Rentals</h2>
+
+        <p>
+            Speedy Rentals provides a convenient way to explore
+            and book cars for your travel needs.
+        </p>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: support@speedyrentals.com</p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 Speedy Rentals. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+
+</html>

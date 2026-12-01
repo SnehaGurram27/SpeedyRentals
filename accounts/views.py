@@ -1,10 +1,25 @@
 
 from rest_framework import generics
-from rest_framework.permissions import IsAuthenticated
+from rest_framework.permissions import IsAuthenticated, AllowAny
+from rest_framework import status
+from rest_framework.response import Response
+
 from drf_spectacular.utils import extend_schema
 
 from .models import Profile
-from .serializers import ProfileSerializer
+from .serializers import ProfileSerializer, RegisterSerializer
+
+
+# Customer Registration API
+@extend_schema(
+    tags=['Customer Account'],
+    summary='Register a new customer',
+    description='Create a new customer account using username, email and password.'
+)
+class RegisterAPIView(generics.CreateAPIView):
+
+    serializer_class = RegisterSerializer
+    permission_classes = [AllowAny]
 
 
 # Customer Profile API
@@ -26,3 +41,4 @@ class ProfileAPIView(generics.RetrieveUpdateAPIView):
             user=self.request.user
         )
         return profile
+

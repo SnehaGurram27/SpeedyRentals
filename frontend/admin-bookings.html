@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Bookings | Speedy Rentals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Speedy<span>Rentals</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+            <li><a href="admin-cars.html">Manage Cars</a></li>
+            <li><a href="admin-bookings.html">Manage Bookings</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="admin-bookings-section">
+    <div class="admin-bookings-container">
+
+        <h1>Manage Bookings</h1>
+
+        <p class="admin-subtitle">
+            View and manage all customer car rental bookings.
+        </p>
+
+        <div id="bookingMessage"></div>
+
+        <!-- Booking Summary -->
+        <div class="booking-summary-cards">
+
+            <div class="booking-summary-card">
+                <h3>Total Bookings</h3>
+                <p id="totalAdminBookings">Loading...</p>
+            </div>
+
+            <div class="booking-summary-card">
+                <h3>Pending</h3>
+                <p id="pendingAdminBookings">Loading...</p>
+            </div>
+
+            <div class="booking-summary-card">
+                <h3>Confirmed</h3>
+                <p id="confirmedAdminBookings">Loading...</p>
+            </div>
+
+            <div class="booking-summary-card">
+                <h3>Cancelled</h3>
+                <p id="cancelledAdminBookings">Loading...</p>
+            </div>
+
+        </div>
+
+        <!-- Bookings Table -->
+        <div class="admin-bookings-list">
+
+            <h2>All Customer Bookings</h2>
+
+            <div class="admin-table-wrapper">
+
+                <table class="admin-table">
+
+                    <thead>
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Customer ID</th>
+                            <th>Car ID</th>
+                            <th>Pickup Date</th>
+                            <th>Return Date</th>
+                            <th>Total Amount</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminBookingsTableBody">
+                        <tr>
+                            <td colspan="8">Loading bookings...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<script src="api.js"></script>
+<script src="admin-bookings.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
